@@ -73,11 +73,7 @@ inspireme.ios/
 │       └── QuoteContentViews.swift
 ├── project.yml                   # XcodeGen 설정
 └── docs/
-    ├── screenshots/              # 스크린샷
-    └── start/
-        ├── 1_inspire_ios_prd.md
-        ├── 1_inspire_ios_implementation.md
-        └── 1_inspire_ios_todo.md
+    └── screenshots/              # 스크린샷
 ```
 
 ## 설치 방법
@@ -184,12 +180,6 @@ GET /api/widget/quote-of-the-day?lang={ko|en}              # 오늘의 명언
 GET /api/widget/random?lang={ko|en}&count=1&topics={토픽}   # 랜덤 명언
 GET /api/widget/topics?q={검색어}&lang={ko|en}              # 토픽 검색
 ```
-
-## 문서
-
-- [PRD (기능 명세 및 결정 사항)](docs/start/1_inspire_ios_prd.md)
-- [구현 문서](docs/start/1_inspire_ios_implementation.md)
-- [TODO 체크리스트](docs/start/1_inspire_ios_todo.md)
 
 ## 관련 프로젝트
 
